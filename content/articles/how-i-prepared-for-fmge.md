@@ -4,6 +4,7 @@ slug: how-i-prepared-for-fmge
 category: fmge-journey
 tags: [fmge, study plan]
 status: idea
+coming_soon: true
 author: muskan-goyal
 planned: 2027-01
 summary: The plan, the books and the mistakes behind a first-attempt pass.

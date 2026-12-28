@@ -36,7 +36,7 @@ The contact page shows a button for each of `email`, `linkedin` and `instagram` 
 
 ## From idea to published article
 
-`status` moves through `idea`, `draft`, `fact-check`, `medical-review`, `approved`, `published` and, at the end, `archived`. Only `published` articles get a page. Anything earlier shows as a title marked "Planned" or "Being checked".
+`status` moves through `idea`, `draft`, `fact-check`, `medical-review`, `approved`, `published` and, at the end, `archived`. Only `published` articles get a page. Anything earlier shows as a title marked "Planned" or "Being checked", or "Coming soon" if the article has `coming_soon: true`.
 
 The build stops unless a published article has:
 

@@ -27,6 +27,7 @@ content:
         options: { values: [idea, draft, fact-check, medical-review, approved, published, archived] }
       - { name: author, label: Author, type: string, required: true, default: muskan-goyal }
       - { name: ai_assisted, label: Written with AI help, type: boolean }
+      - { name: coming_soon, label: 'Show as "Coming soon"', type: boolean }
       - { name: planned, label: "Planned month (2027-01)", type: string }
       - { name: summary, label: Short summary, type: text, required: true }
       - name: sketch
