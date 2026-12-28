@@ -2,7 +2,12 @@
   "id": "muskan-goyal",
   "name": "Dr. Muskan Goyal",
   "headline": "MBBS graduate, FMGE qualified",
-  "intro": "I'm Muskan. This is where I share what I'm learning in medicine, make health information easier to understand, and keep a record of my journey as I grow.",
+  "intro": "I share what I'm learning in medicine, and explain health in words that make sense.",
+  "lines": {
+    "main": "Behind every heartbeat is a story worth listening to.",
+    "about": "Medicine begins with listening."
+  },
+  "aboutShort": "I studied medicine in Kyrgyzstan, and I'm based in Jaipur, Rajasthan. I care about explaining things clearly and treating people with respect.",
   "about": [
     "I studied medicine at Asian International University in Kyrgyzstan, graduated in 2026, and cleared the FMGE on my first attempt in October 2026.",
     "Back home in Rajasthan, I spent two months assisting doctors in Alwar, with exposure to the general ward and the intensive care unit. I care about listening well, explaining things clearly, and treating patients and their families with respect."
@@ -11,18 +16,18 @@
   "region": "Jaipur, Rajasthan",
   "languages": ["Hindi", "English"],
   "highlights": [
-    { "key": "MBBS", "title": "Graduated in 2026", "text": "Asian International University, Kyrgyzstan" },
-    { "key": "FMGE", "title": "Cleared in October 2026", "text": "On the first attempt" },
-    { "key": "Ward & ICU", "title": "Two months in Alwar", "text": "Assisting doctors in a hospital" }
+    { "key": "MBBS", "sketch": "cap", "title": "Graduated in 2026", "text": "Asian International University, Kyrgyzstan" },
+    { "key": "FMGE", "sketch": "exam", "title": "Cleared in October 2026", "text": "On the first attempt" },
+    { "key": "Ward & ICU", "sketch": "monitor", "title": "Two months in Alwar", "text": "Assisting doctors in a hospital" }
   ],
   "skills": [
     { "group": "With patients", "items": ["Patient history documentation", "Basic patient assessment", "Vital signs monitoring", "Patient communication and counselling"] },
     { "group": "On the ward", "items": ["General ward workflow", "ICU workflow", "Infection prevention and control", "Teamwork with doctors and hospital staff"] }
   ],
   "interests": [
-    { "title": "Hospital teams", "text": "A clinical assistant or doctor's assistant role, supporting patient care under the guidance of the treating medical team." },
-    { "title": "Academic work", "text": "Teaching sessions, study groups and academic projects where I can contribute and keep learning." },
-    { "title": "Health education", "text": "Projects that explain health clearly, in Hindi or English." }
+    { "title": "Hospital teams", "sketch": "team", "short": "Supporting patient care under a treating team.", "text": "A clinical assistant or doctor's assistant role, supporting patient care under the guidance of the treating medical team." },
+    { "title": "Academic work", "sketch": "board", "short": "Teaching sessions, study groups and projects.", "text": "Teaching sessions, study groups and academic projects where I can contribute and keep learning." },
+    { "title": "Health education", "sketch": "speech", "short": "Clear information in Hindi or English.", "text": "Projects that explain health clearly, in Hindi or English." }
   ],
   "milestones": [
     { "id": "school", "when": "2018", "title": "Finished school in Rajasthan", "text": "Completed Class XII in Sikri, Bharatpur district." },

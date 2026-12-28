@@ -30,6 +30,8 @@ npm run check     # looks for broken links, missing alt text and private details
 
 Page templates are in `lib/`, and the design and motion are in `src/`. `.pages.yml` describes the articles for [Pages CMS](https://app.pagescms.org), which gives a form-based editor. Pages CMS saves to the branch you pick there.
 
+The two large lines on the homepage are `lines` in `profile.json`. They are written for the site, not quotes from Dr. Muskan, so they carry no quotation marks or name. Replace them there when she has chosen her own words.
+
 In `profile.json`, the lists under `records` (internship, registration, employment, certifications, research and so on) can stay empty. A section appears on the site once its list has an entry, so add one only when there is a document behind it.
 
 The contact page shows a button for each of `email`, `linkedin` and `instagram` in `site.json` that is filled in.
