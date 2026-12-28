@@ -1,0 +1,9 @@
+node_modules/
+dist/
+preview/
+.env*
+.DS_Store
+# Private source material never belongs in this repository
+*.pdf
+*.zip
+*.jpeg
