@@ -1,10 +1,12 @@
 ---
-title: "Study notes that you will actually use again"
+title: "How to organize medical study notes"
 slug: study-notes
-topic: learning
-sketch: book
+category: study-skills
+tags: [notes, revision]
 status: draft
-date: 2026-12-28
+ai_assisted: true
+author: muskan-goyal
+planned: 2027-01
 summary: Why rereading feels productive but isn't, and a simple weekly routine built on testing yourself.
 sources:
   - title: "Improving Students' Learning With Effective Learning Techniques (Dunlosky and colleagues, 2013)"

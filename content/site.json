@@ -1,22 +1,9 @@
 {
   "name": "Dr. Muskan Goyal",
-  "headline": "MBBS graduate, FMGE qualified",
+  "tagline": "Medicine, with a human perspective",
   "url": "https://drmuskangoyal.pixeltocloud.com",
-  "description": "Dr. Muskan Goyal is an MBBS graduate who cleared the FMGE on her first attempt. She shares her medical journey, study notes and clear health information.",
-  "intro": "I'm Muskan. This is where I share what I'm learning in medicine, make health information easier to understand, and keep a record of my journey as I grow.",
-  "about": [
-    "I studied medicine at Asian International University in Kyrgyzstan, graduated in 2026, and cleared the FMGE on my first attempt in October 2026.",
-    "Back home in Rajasthan, I spent two months assisting doctors in Alwar, with exposure to the general ward and the intensive care unit. I care about listening well, explaining things clearly, and treating patients and their families with respect."
-  ],
-  "region": "Jaipur, Rajasthan",
-  "languages": "Hindi and English",
-  "email": "",
-  "linkedin": "",
-  "instagram": "",
-  "facts": [
-    { "key": "MBBS", "title": "Graduated in 2026", "text": "Asian International University, Kyrgyzstan" },
-    { "key": "FMGE", "title": "Cleared in October 2026", "text": "On the first attempt" },
-    { "key": "Ward & ICU", "title": "Two months in Alwar", "text": "Assisting doctors in a hospital" }
-  ],
-  "skills": ["Patient history documentation", "Vital signs monitoring", "Basic patient assessment", "Infection prevention and control", "General ward and ICU workflow", "Patient communication and counselling"]
+  "description": "Dr. Muskan Goyal, MBBS graduate who cleared the FMGE on her first attempt, shares her medical journey, study notes and clear health information.",
+  "contact": { "email": "", "linkedin": "", "instagram": "" },
+  "searchConsoleVerification": "",
+  "analytics": { "script": "", "attributes": {}, "privacyNote": "" }
 }

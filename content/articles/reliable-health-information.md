@@ -1,15 +1,18 @@
 ---
-title: "Is this health advice reliable? Five questions to ask"
+title: "How to recognize reliable health information"
 slug: reliable-health-information
-topic: health
-sketch: lens
+category: health-literacy
+tags: [health information, online safety]
 status: draft
-date: 2026-12-28
-summary: A quick check for the next health message, video or website that lands on your phone.
+ai_assisted: true
+author: muskan-goyal
+planned: 2027-01
+summary: Five questions to ask about the next health message, video or website that lands on your phone.
 sources:
   - title: "Evaluating Internet Health Information: a tutorial"
     publisher: MedlinePlus, US National Library of Medicine
     url: https://medlineplus.gov/webeval/webevaltranscript.html
+    checked: 2026-12-28
   - title: "Evaluating Health Information"
     publisher: MedlinePlus, US National Library of Medicine
     url: https://medlineplus.gov/evaluatinghealthinformation.html

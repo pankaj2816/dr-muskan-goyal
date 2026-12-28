@@ -1,4 +1,5 @@
-# Lets Muskan edit the site from a form at https://app.pagescms.org, without touching code.
+# Lets Muskan edit articles from a form at https://app.pagescms.org, without touching code.
+# The build enforces the publishing rules in README.md, whatever is entered here.
 media:
   input: public/images
   output: /images
@@ -8,28 +9,35 @@ content:
     type: collection
     path: content/articles
     view:
-      fields: [title, status, date]
+      fields: [title, category, status]
     fields:
       - { name: title, label: Title, type: string, required: true }
       - { name: slug, label: "Web address (lowercase-with-dashes)", type: string, required: true }
-      - name: topic
+      - name: category
         label: Topic
         type: select
         required: true
-        options: { values: [fmge, learning, health, journal] }
-      - name: sketch
-        label: Drawing on the card
-        type: select
-        options: { values: [compass, book, lens, cap, stethoscope, heart] }
+        options: { values: [fmge-journey, knowledge-transfer, study-skills, health-literacy, journal, research-explained, resources] }
+      - { name: tags, label: Tags, type: string, list: true }
       - name: status
         label: "Status (only 'published' appears on the website)"
         type: select
         required: true
-        default: draft
-        options: { values: [draft, published] }
-      - { name: date, label: Date, type: date, required: true }
-      - { name: reviewer, label: "Reviewed by (health articles)", type: string }
+        default: idea
+        options: { values: [idea, draft, fact-check, medical-review, approved, published, archived] }
+      - { name: author, label: Author, type: string, required: true, default: muskan-goyal }
+      - { name: ai_assisted, label: Written with AI help, type: boolean }
+      - { name: planned, label: "Planned month (2027-01)", type: string }
       - { name: summary, label: Short summary, type: text, required: true }
+      - name: sketch
+        label: Drawing on the card (optional)
+        type: select
+        options: { values: [compass, book, lens, cap, stethoscope, heart, pen, microscope, folder] }
+      - name: lang
+        label: Language
+        type: select
+        options: { values: [en, hi] }
+      - { name: translation_of, label: "Translation of (web address of the other version)", type: string }
       - name: sources
         label: Sources
         type: object
@@ -38,4 +46,12 @@ content:
           - { name: title, label: Title, type: string }
           - { name: publisher, label: Publisher, type: string }
           - { name: url, label: Link, type: string }
+          - { name: checked, label: Date you checked it, type: date }
+      - { name: reviewer, label: "Medical reviewer (id from reviewers.json)", type: string }
+      - { name: reviewed, label: Date reviewed, type: date }
+      - { name: review_due, label: Review again by, type: date }
+      - { name: approved_by, label: "Approved by (muskan-goyal)", type: string }
+      - { name: approved_on, label: Date approved, type: date }
+      - { name: published, label: Date published, type: date }
+      - { name: updated, label: Date updated, type: date }
       - { name: body, label: Article, type: rich-text }

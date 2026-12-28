@@ -1,0 +1,65 @@
+{
+  "id": "muskan-goyal",
+  "name": "Dr. Muskan Goyal",
+  "headline": "MBBS graduate, FMGE qualified",
+  "intro": "I'm Muskan. This is where I share what I'm learning in medicine, make health information easier to understand, and keep a record of my journey as I grow.",
+  "about": [
+    "I studied medicine at Asian International University in Kyrgyzstan, graduated in 2026, and cleared the FMGE on my first attempt in October 2026.",
+    "Back home in Rajasthan, I spent two months assisting doctors in Alwar, with exposure to the general ward and the intensive care unit. I care about listening well, explaining things clearly, and treating patients and their families with respect."
+  ],
+  "authorNote": "MBBS graduate who cleared the FMGE on her first attempt in 2026. She writes about medical study, early hospital experience and understanding health information.",
+  "region": "Jaipur, Rajasthan",
+  "languages": ["Hindi", "English"],
+  "highlights": [
+    { "key": "MBBS", "title": "Graduated in 2026", "text": "Asian International University, Kyrgyzstan" },
+    { "key": "FMGE", "title": "Cleared in October 2026", "text": "On the first attempt" },
+    { "key": "Ward & ICU", "title": "Two months in Alwar", "text": "Assisting doctors in a hospital" }
+  ],
+  "skills": [
+    { "group": "With patients", "items": ["Patient history documentation", "Basic patient assessment", "Vital signs monitoring", "Patient communication and counselling"] },
+    { "group": "On the ward", "items": ["General ward workflow", "ICU workflow", "Infection prevention and control", "Teamwork with doctors and hospital staff"] }
+  ],
+  "interests": [
+    { "title": "Hospital teams", "text": "A clinical assistant or doctor's assistant role, supporting patient care under the guidance of the treating medical team." },
+    { "title": "Academic work", "text": "Teaching sessions, study groups and academic projects where I can contribute and keep learning." },
+    { "title": "Health education", "text": "Projects that explain health clearly, in Hindi or English." }
+  ],
+  "milestones": [
+    { "id": "school", "when": "2018", "title": "Finished school in Rajasthan", "text": "Completed Class XII in Sikri, Bharatpur district." },
+    {
+      "id": "mbbs", "when": "2026", "title": "Became an MBBS graduate", "text": "Graduated from Asian International University in Kyrgyzstan.",
+      "featured": true, "image": "graduation"
+    },
+    {
+      "id": "fmge", "when": "October 2026", "title": "Cleared the FMGE", "text": "Passed the Foreign Medical Graduate Examination on the first attempt.",
+      "featured": true, "image": "nameplate",
+      "more": { "label": "What is the FMGE?", "text": "It is the national screening exam for Indian graduates of medical colleges abroad. Passing it is a required step towards registering as a doctor in India." }
+    },
+    {
+      "id": "alwar", "when": "Two months", "title": "Assisted doctors in Alwar", "text": "Worked alongside doctors and hospital staff, with exposure to general ward and ICU workflows.",
+      "featured": true, "image": "stethoscope",
+      "more": { "label": "What this involved", "items": ["Assisting doctors with day-to-day clinical activities", "Seeing how the general ward and intensive care unit work", "Working with doctors and healthcare staff around patients"], "text": "This was an assisting role alongside doctors, not independent practice." }
+    },
+    { "id": "next", "when": "Next", "title": "Growing in a hospital team", "text": "Looking for a clinical assistant role, to keep learning under the guidance of a treating medical team.", "open": true }
+  ],
+  "records": {
+    "education": [
+      { "title": "MBBS", "org": "Asian International University, Kyrgyzstan", "when": "2026" },
+      { "title": "Class XII, Rajasthan Board (RBSE)", "org": "Sikri, Bharatpur district", "when": "2018" }
+    ],
+    "examinations": [
+      { "title": "Foreign Medical Graduate Examination (FMGE)", "org": "Passed on the first attempt", "when": "October 2026" }
+    ],
+    "clinicalExposure": [
+      { "title": "Doctor's assistant", "org": "Alwar, Rajasthan", "when": "Two months", "text": "General ward and ICU exposure, assisting doctors. Not independent practice." }
+    ],
+    "internship": [],
+    "registration": [],
+    "employment": [],
+    "certifications": [],
+    "postgraduate": [],
+    "research": [],
+    "publications": [],
+    "achievements": []
+  }
+}

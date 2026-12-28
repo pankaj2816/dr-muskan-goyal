@@ -1,0 +1,9 @@
+[
+  { "slug": "fmge-journey", "name": "FMGE Journey", "for": "students", "sketch": "compass", "review": "owner", "text": "Preparing for the exam, and the steps that follow it." },
+  { "slug": "knowledge-transfer", "name": "Medical Knowledge Transfer", "short": "Knowledge Transfer", "for": "students", "sketch": "stethoscope", "review": "medical", "text": "Medical topics broken down for fellow students." },
+  { "slug": "study-skills", "name": "Study Skills", "for": "students", "sketch": "book", "review": "owner", "text": "Notes, revision and routines that hold up over years of study." },
+  { "slug": "health-literacy", "name": "Health Literacy", "for": "readers", "sketch": "lens", "review": "medical", "text": "Plain explanations that help you ask better questions." },
+  { "slug": "journal", "name": "Professional Journal", "short": "Journal", "for": "readers", "sketch": "pen", "review": "owner", "text": "Reflections from training and hospital life. Never about identifiable patients." },
+  { "slug": "research-explained", "name": "Research Explained", "for": "readers", "sketch": "microscope", "review": "medical", "text": "What a study did, what it found, and what it can't tell us." },
+  { "slug": "resources", "name": "Educational Resources", "short": "Resources", "for": "students", "sketch": "folder", "review": "owner", "text": "Checklists and guides to keep and reuse." }
+]

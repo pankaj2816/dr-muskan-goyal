@@ -1,15 +1,20 @@
 {
   "name": "dr-muskan-goyal",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "description": "Personal website of Dr. Muskan Goyal: medical journey, articles and knowledge sharing.",
   "scripts": {
     "build": "node build.mjs",
-    "preview": "node build.mjs --drafts --out preview",
-    "check": "node check.mjs"
+    "preview": "node build.mjs --preview",
+    "start": "node build.mjs --preview && node serve.mjs preview",
+    "check": "node check.mjs",
+    "test": "node --test",
+    "status": "node status.mjs"
   },
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "dependencies": {
     "marked": "^18.4.4",
     "yaml": "^2.8.0"

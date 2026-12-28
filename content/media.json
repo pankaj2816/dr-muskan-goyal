@@ -1,0 +1,8 @@
+{
+  "hero": { "width": 1200, "height": 1298, "alt": "Dr. Muskan Goyal in a white coat with a stethoscope, smiling with her arms folded" },
+  "portrait": { "width": 900, "height": 1039, "alt": "Dr. Muskan Goyal in a white coat, smiling" },
+  "about": { "width": 1000, "height": 1334, "alt": "Muskan seated, wearing a cream suit and her nameplate" },
+  "graduation": { "width": 900, "height": 1190, "alt": "Muskan in a blue graduation gown and cap with a Class of 2026 sash" },
+  "nameplate": { "width": 1000, "height": 1333, "alt": "Muskan in a graduation cap holding a nameplate that reads Dr. Muskan Goyal, M.B.B.S" },
+  "stethoscope": { "width": 900, "height": 974, "alt": "Muskan in a white coat holding out a stethoscope" }
+}

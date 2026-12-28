@@ -1,10 +1,12 @@
 ---
 title: "Cleared the FMGE. What comes next?"
 slug: after-fmge
-topic: fmge
-sketch: compass
+category: fmge-journey
+tags: [fmge, registration, internship]
 status: draft
-date: 2026-12-28
+ai_assisted: true
+author: muskan-goyal
+planned: 2027-02
 summary: The steps between an FMGE pass and full registration as a doctor in India, in the order they happen.
 sources:
   - title: "Notice of 18 March 2026"
