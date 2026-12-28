@@ -34,7 +34,7 @@ function toast(message) {
 /* Lines and sketches draw when they come into view. The text beside them is always visible. */
 const seen = new IntersectionObserver((entries) => entries.forEach((e) => {
   if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target) }
-}), { threshold: 0.3 })
+}), { threshold: 0.06 })
 $$('[data-reveal], .card, .empty, .article-art, .lost').forEach((el) => seen.observe(el))
 
 /* Knowledge hub: search and topic filters, kept in the address so a view can be shared */

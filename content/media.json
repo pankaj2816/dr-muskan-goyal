@@ -6,7 +6,6 @@
   "nameplate": { "width": 1000, "height": 1333, "alt": "Muskan in a graduation cap holding a nameplate that reads Dr. Muskan Goyal, M.B.B.S" },
   "suit": { "width": 1200, "height": 1154, "alt": "Muskan in a cream suit on a tree-lined square, looking to one side and smiling" },
   "campus": { "width": 1200, "height": 1392, "alt": "Muskan outdoors in a blue graduation gown and a white sash that reads Graduate" },
-  "scrubs": { "width": 1200, "height": 1440, "alt": "Muskan in blue scrubs with a stethoscope around her neck" },
-  "coat": { "width": 1400, "height": 1494, "alt": "Dr. Muskan Goyal in a white coat, hands together, smiling" },
+  "scrubs": { "width": 1400, "height": 916, "alt": "Muskan in blue scrubs with a stethoscope around her neck" },
   "stethoscope": { "width": 900, "height": 974, "alt": "Muskan in a white coat holding out a stethoscope" }
 }
